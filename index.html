@@ -1,0 +1,722 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ramadhan Fest 1448 H · Masjid Umar Al Faruq</title>
+<meta name="description" content="Infaq Ramadhan Fest 1448 H Masjid Umar Al Faruq: ifthar, kajian, dan TPA anak.">
+<meta name="theme-color" content="#14583a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Fraunces:opsz,wght@9..144,500;9..144,600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#f6f5f0; --surface:#ffffff; --sunk:#efede6;
+  --ink:#18201b; --muted:#5d6861; --line:#e2dfd5;
+  --green:#14583a; --green-2:#1d7a50; --green-soft:#e3efe7; --on-green:#f3f8f4;
+  --gold:#c98a1b; --gold-soft:#f7ecd6;
+  --danger:#b3261e;
+  --radius:16px;
+  --shadow:0 1px 2px rgba(20,40,30,.05), 0 8px 24px -12px rgba(20,40,30,.12);
+  --serif:"Fraunces", Georgia, serif;
+  --sans:"DM Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0e1411; --surface:#151d18; --sunk:#1b2520;
+    --ink:#e9eee9; --muted:#9aa7a0; --line:#26322b;
+    --green:#1f6b47; --green-2:#4cbf86; --green-soft:#183326; --on-green:#eef6f0;
+    --gold:#e3a63c; --gold-soft:#2e2615;
+    --shadow:0 1px 2px rgba(0,0,0,.3), 0 8px 24px -12px rgba(0,0,0,.5);
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0e1411; --surface:#151d18; --sunk:#1b2520;
+  --ink:#e9eee9; --muted:#9aa7a0; --line:#26322b;
+  --green:#1f6b47; --green-2:#4cbf86; --green-soft:#183326; --on-green:#eef6f0;
+  --gold:#e3a63c; --gold-soft:#2e2615;
+  --shadow:0 1px 2px rgba(0,0,0,.3), 0 8px 24px -12px rgba(0,0,0,.5);
+  color-scheme:dark;
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.6 var(--sans);-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+@media (min-width:720px){.wrap{padding:0 32px}}
+.num{font-variant-numeric:tabular-nums}
+
+/* ---------- header ---------- */
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:saturate(1.4) blur(10px);-webkit-backdrop-filter:saturate(1.4) blur(10px);border-bottom:1px solid transparent;transition:border-color .2s}
+header.scrolled{border-bottom-color:var(--line)}
+.bar{display:flex;align-items:center;gap:24px;height:68px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:700;letter-spacing:-.01em}
+.brand svg{width:30px;height:30px;color:var(--green-2)}
+.brand small{display:block;font-weight:500;font-size:12px;color:var(--muted);letter-spacing:0;line-height:1.1}
+.brand span{line-height:1.15}
+nav.links{display:none;gap:28px;margin-left:auto;font-size:14px;font-weight:500}
+nav.links a{text-decoration:none;color:var(--muted);transition:color .15s}
+nav.links a:hover{color:var(--ink)}
+.bar-actions{display:flex;align-items:center;gap:8px;margin-left:auto}
+@media (min-width:880px){nav.links{display:flex}.bar-actions{margin-left:16px}}
+.icon-btn{width:40px;height:40px;border-radius:10px;border:1px solid var(--line);background:var(--surface);display:grid;place-items:center;cursor:pointer}
+.icon-btn svg{width:18px;height:18px}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:44px;padding:0 20px;border-radius:10px;border:1px solid transparent;font-weight:600;font-size:15px;text-decoration:none;cursor:pointer;transition:transform .12s, background .15s, border-color .15s;white-space:nowrap}
+.btn:active{transform:translateY(1px)}
+.btn-primary{background:var(--green);color:var(--on-green)}
+.btn-primary:hover{background:color-mix(in srgb,var(--green) 88%,#000)}
+.btn-light{background:var(--on-green);color:#123c28}
+.btn-light:hover{background:#fff}
+.btn-ghost-light{border-color:rgba(255,255,255,.35);color:var(--on-green);background:transparent}
+.btn-ghost-light:hover{border-color:rgba(255,255,255,.7)}
+.btn-outline{border-color:var(--line);background:var(--surface)}
+.btn-outline:hover{border-color:var(--muted)}
+.btn-sm{height:40px;padding:0 16px;font-size:14px}
+.btn-block{width:100%}
+.btn svg{width:18px;height:18px}
+
+/* ---------- hero ---------- */
+.hero{margin-top:8px;position:relative;background:var(--green);color:var(--on-green);border-radius:24px;overflow:hidden;isolation:isolate}
+.hero::after{content:"";position:absolute;left:24px;right:24px;bottom:-10px;height:10px;border-radius:0 0 16px 16px;background:var(--green-soft);z-index:-2}
+.hero-inner{display:grid;gap:32px;padding:40px 24px 36px;position:relative}
+@media (min-width:880px){.hero-inner{grid-template-columns:1.1fr 1fr;padding:72px 64px;align-items:center}}
+.hero .pattern{position:absolute;inset:0;z-index:-1;color:#fff;opacity:.09}
+@media (min-width:880px){.hero .pattern{left:45%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 35%);mask-image:linear-gradient(90deg,transparent,#000 35%);opacity:.14}}
+.sq{position:absolute;width:14px;height:14px}
+.sq.a{top:22px;left:22px;background:var(--on-green)}
+.sq.b{bottom:22px;left:22px;background:#0b2f1f}
+.eyebrow{font-size:13px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;opacity:.8;margin:0 0 14px}
+h1{font-family:var(--serif);font-weight:500;font-size:clamp(38px,7vw,64px);line-height:1.02;letter-spacing:-.02em;margin:0 0 18px}
+h1 em{font-style:normal;color:#f2c46d}
+.hero p.lead{margin:0 0 28px;max-width:44ch;font-size:17px;opacity:.88}
+.hero .cta{display:flex;flex-wrap:wrap;gap:10px}
+
+.hero-card{background:var(--surface);color:var(--ink);border-radius:var(--radius);padding:24px;box-shadow:0 20px 40px -20px rgba(0,0,0,.4)}
+.hc-top{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 12px;font-size:13px;color:var(--muted)}
+.pill{display:inline-flex;align-items:center;gap:6px;padding:4px 10px;border-radius:999px;background:var(--green-soft);color:var(--green-2);font-weight:600;font-size:12px}
+.pill i{width:6px;height:6px;border-radius:50%;background:currentColor}
+.pill.wait{background:var(--gold-soft);color:var(--gold)}
+.big{font-family:var(--serif);font-weight:600;font-size:clamp(34px,5vw,44px);letter-spacing:-.02em;line-height:1.1;margin:14px 0 4px}
+.track{height:8px;border-radius:99px;background:var(--sunk);overflow:hidden;margin:18px 0 10px}
+.fill{height:100%;width:0;background:var(--green-2);border-radius:inherit;transition:width 1.2s cubic-bezier(.2,.7,.2,1)}
+.hc-meta{display:flex;justify-content:space-between;font-size:13px;color:var(--muted)}
+.hc-meta b{color:var(--ink);font-weight:600}
+.hc-grid{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line);margin-top:20px;padding-top:16px}
+.hc-grid div+div{border-left:1px solid var(--line);padding-left:16px}
+.hc-grid strong{display:block;font-family:var(--serif);font-weight:600;font-size:22px}
+.hc-grid span{font-size:13px;color:var(--muted)}
+
+/* ---------- sections ---------- */
+section.block{padding:72px 0 0;scroll-margin-top:24px}
+@media (min-width:880px){section.block{padding-top:112px}}
+.head{display:grid;gap:10px;margin-bottom:32px}
+@media (min-width:880px){.head{grid-template-columns:1fr 1fr;align-items:end;gap:48px}}
+.kicker{font-size:13px;font-weight:600;color:var(--green-2);letter-spacing:.06em;text-transform:uppercase;margin:0}
+h2{font-family:var(--serif);font-weight:500;font-size:clamp(28px,4vw,40px);line-height:1.12;letter-spacing:-.015em;margin:6px 0 0}
+.head p{margin:0;color:var(--muted);max-width:52ch}
+
+/* kebutuhan */
+.needs{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.need{display:grid;grid-template-columns:1fr auto;gap:4px 24px;padding:20px 24px;border-bottom:1px solid var(--line)}
+.need h3{margin:0;font-size:16px;font-weight:600}
+.need p{margin:0;font-size:14px;color:var(--muted);grid-column:1}
+.need .amt{grid-row:1 / span 2;grid-column:2;align-self:center;text-align:right;font-weight:600}
+.need .amt small{display:block;font-weight:500;color:var(--muted);font-size:12px}
+.need .share{grid-column:1 / -1;height:4px;background:var(--sunk);border-radius:9px;margin-top:10px;overflow:hidden}
+.need .share i{display:block;height:100%;background:var(--green-2);opacity:.75;border-radius:inherit}
+.need.featured{background:var(--gold-soft)}
+.need.featured .amt{color:var(--gold)}
+.need.total{border-bottom:0;background:var(--sunk)}
+.need.total h3{font-family:var(--serif);font-weight:600;font-size:18px}
+.need.total .amt{font-family:var(--serif);font-size:20px}
+
+/* langkah */
+.steps{display:grid;gap:12px;counter-reset:s}
+@media (min-width:720px){.steps{grid-template-columns:repeat(3,1fr);gap:0;border-top:1px solid var(--line)}}
+.step{padding:22px 0;border-top:1px solid var(--line)}
+@media (min-width:720px){.step{border-top:0;padding:28px 28px 0 0}.step+.step{padding-left:28px;border-left:1px solid var(--line)}}
+.step::before{counter-increment:s;content:"0" counter(s);font-family:var(--serif);font-size:15px;color:var(--green-2);font-weight:600}
+.step h3{margin:10px 0 6px;font-size:18px;font-weight:600}
+.step p{margin:0;color:var(--muted);font-size:15px}
+
+/* pembayaran */
+.pay{display:grid;gap:16px;margin-top:40px}
+@media (min-width:880px){.pay{grid-template-columns:1.2fr 1fr}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:24px}
+@media (min-width:720px){.card{padding:32px}}
+.bank-logo{display:flex;align-items:center;gap:10px;font-weight:600}
+.bank-logo b{display:grid;place-items:center;width:40px;height:40px;border-radius:10px;background:var(--green-soft);color:var(--green-2);font-size:13px;letter-spacing:.02em}
+.acct{font-family:var(--serif);font-size:clamp(30px,5vw,40px);font-weight:600;letter-spacing:.02em;margin:24px 0 2px}
+.acct-name{color:var(--muted);margin:0 0 24px}
+.qris{display:flex;gap:20px;align-items:center}
+.qris button{flex:none;width:120px;padding:6px;border-radius:12px;border:1px solid var(--line);background:#fff;cursor:zoom-in}
+.qris h3{margin:0 0 4px;font-size:17px}
+.qris p{margin:0 0 10px;font-size:14px;color:var(--muted)}
+.qris a{font-size:14px;font-weight:600;color:var(--green-2);text-decoration:none}
+.note{font-size:13px;color:var(--muted);margin:16px 0 0}
+
+/* form */
+.form-grid{display:grid;gap:16px}
+@media (min-width:880px){.form-grid{grid-template-columns:.85fr 1.15fr;gap:48px;align-items:start}}
+.aside h2{margin-bottom:12px}
+.aside p{color:var(--muted);margin:0 0 24px}
+.prayers{display:grid;gap:10px}
+.prayer{border-left:2px solid var(--green-2);padding:2px 0 2px 14px}
+.prayer q{display:block;font-family:var(--serif);font-size:16px;line-height:1.45;quotes:"“" "”"}
+.prayer span{font-size:13px;color:var(--muted)}
+.prayers-empty{font-size:14px;color:var(--muted);padding:14px 16px;border:1px dashed var(--line);border-radius:12px}
+
+form{display:grid;gap:18px}
+.row{display:grid;gap:18px}
+@media (min-width:600px){.row.two{grid-template-columns:1fr 1fr}}
+label.f{display:grid;gap:6px;font-size:14px;font-weight:600}
+label.f small{font-weight:400;color:var(--muted)}
+.input,select.input,textarea.input{width:100%;height:46px;border:1px solid var(--line);background:var(--bg);border-radius:10px;padding:0 14px;outline:none;transition:border-color .15s, box-shadow .15s}
+textarea.input{height:auto;min-height:92px;padding:12px 14px;resize:vertical}
+.input:focus{border-color:var(--green-2);box-shadow:0 0 0 3px color-mix(in srgb,var(--green-2) 20%,transparent);background:var(--surface)}
+.money{position:relative}
+.money span{position:absolute;left:14px;top:50%;transform:translateY(-50%);color:var(--muted);font-weight:500}
+.money .input{padding-left:42px;font-weight:600}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{height:36px;padding:0 14px;border-radius:999px;border:1px solid var(--line);background:var(--surface);font-size:13px;font-weight:500;cursor:pointer;transition:all .15s}
+.chip:hover{border-color:var(--muted)}
+.chip[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:var(--on-green)}
+.seg{display:grid;grid-template-columns:repeat(3,1fr);background:var(--sunk);padding:4px;border-radius:12px;gap:4px}
+.seg input{position:absolute;opacity:0;pointer-events:none}
+.seg label{display:grid;place-items:center;height:38px;border-radius:9px;font-size:14px;font-weight:500;cursor:pointer;color:var(--muted);transition:all .15s;text-align:center}
+.seg input:checked+label{background:var(--surface);color:var(--ink);box-shadow:var(--shadow)}
+.seg input:focus-visible+label{outline:2px solid var(--green-2)}
+.check{display:flex;gap:10px;align-items:center;font-size:14px;cursor:pointer}
+.check input{width:18px;height:18px;accent-color:var(--green-2)}
+.msg{display:none;font-size:14px;border-radius:10px;padding:12px 14px}
+.msg.show{display:block}
+.msg.err{background:color-mix(in srgb,var(--danger) 10%,transparent);color:var(--danger)}
+.done{display:none;text-align:left}
+.done.show{display:block}
+.done .tick{width:48px;height:48px;border-radius:50%;background:var(--green-soft);color:var(--green-2);display:grid;place-items:center;margin-bottom:18px}
+.done h3{font-family:var(--serif);font-weight:500;font-size:26px;margin:0 0 8px;line-height:1.2}
+.done p{color:var(--muted);margin:0 0 22px}
+.done .actions{display:flex;gap:10px;flex-wrap:wrap}
+.btn-wa{background:#1f8f52;color:#fff}
+.btn-wa:hover{background:#187844}
+
+/* rating */
+.rate{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
+.rate button{height:56px;border:1px solid var(--line);background:var(--surface);border-radius:10px;cursor:pointer;display:grid;place-content:center;gap:0;transition:all .15s}
+.rate button b{font-family:var(--serif);font-size:18px;font-weight:600;line-height:1}
+.rate button span{font-size:11px;color:var(--muted);margin-top:4px}
+.rate button[aria-pressed="true"]{background:var(--green);border-color:var(--green);color:var(--on-green)}
+.rate button[aria-pressed="true"] span{color:inherit;opacity:.85}
+
+/* footer */
+footer{margin-top:112px;border-top:1px solid var(--line);padding:40px 0 56px;font-size:14px;color:var(--muted)}
+.foot{display:grid;gap:24px}
+@media (min-width:720px){.foot{grid-template-columns:1fr auto;align-items:end}}
+.foot strong{color:var(--ink);display:block;font-size:15px}
+.contacts{display:flex;flex-wrap:wrap;gap:8px}
+.contacts a{display:inline-flex;align-items:center;gap:8px;height:38px;padding:0 14px;border:1px solid var(--line);border-radius:10px;text-decoration:none;color:var(--ink);font-weight:500;background:var(--surface)}
+.contacts a:hover{border-color:var(--muted)}
+
+/* dialog */
+dialog{border:0;padding:0;border-radius:18px;max-width:min(420px,92vw);background:#fff;box-shadow:0 30px 60px rgba(0,0,0,.35)}
+dialog::backdrop{background:rgba(8,16,12,.6)}
+dialog img{border-radius:18px 18px 0 0}
+dialog .dlg-foot{display:flex;gap:8px;padding:12px}
+
+/* mobile sticky cta */
+.mbar{position:fixed;left:12px;right:12px;bottom:12px;z-index:30;display:flex;gap:8px;padding:8px;background:var(--surface);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow);transform:translateY(140%);transition:transform .25s}
+.mbar.show{transform:none}
+.mbar .btn{flex:1;height:44px}
+@media (min-width:880px){.mbar{display:none}}
+
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+:focus-visible{outline:2px solid var(--green-2);outline-offset:2px}
+</style>
+</head>
+<body>
+
+<header id="top">
+  <div class="wrap bar">
+    <a class="brand" href="#" aria-label="Ramadhan Fest, kembali ke atas">
+      <svg viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 2l4.1 5.9L27 9l-1.1 6.9L30 22l-6.5 2.3L21 31l-5-4.6L11 31l-2.5-6.7L2 22l4.1-6.1L5 9l6.9-1.1z" fill="currentColor" opacity=".16"/><path d="M20.5 11.5a7 7 0 1 0 0 9 5.6 5.6 0 1 1 0-9z" fill="currentColor"/></svg>
+      <span>Ramadhan Fest<small>Masjid Umar Al Faruq</small></span>
+    </a>
+    <nav class="links" aria-label="Navigasi">
+      <a href="#kebutuhan">Kebutuhan</a>
+      <a href="#cara">Cara infaq</a>
+      <a href="#catat">Catat infaq</a>
+      <a href="#masukan">Masukan</a>
+    </nav>
+    <div class="bar-actions">
+      <button class="icon-btn" id="theme" aria-label="Ganti tema terang atau gelap">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M20 14.5A8 8 0 1 1 9.5 4a6.5 6.5 0 0 0 10.5 10.5z"/></svg>
+      </button>
+      <a class="btn btn-primary btn-sm" href="#catat">Infaq</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <div class="wrap">
+    <section class="hero" aria-labelledby="judul">
+      <svg class="pattern" aria-hidden="true" width="100%" height="100%">
+        <defs>
+          <pattern id="star" width="56" height="56" patternUnits="userSpaceOnUse">
+            <g fill="none" stroke="currentColor" stroke-width="1.2">
+              <rect x="14" y="14" width="28" height="28"/>
+              <rect x="14" y="14" width="28" height="28" transform="rotate(45 28 28)"/>
+              <path d="M0 0l14 14M56 0L42 14M0 56l14-14M56 56L42 42"/>
+            </g>
+          </pattern>
+        </defs>
+        <rect width="100%" height="100%" fill="url(#star)"/>
+      </svg>
+      <i class="sq a" aria-hidden="true"></i><i class="sq b" aria-hidden="true"></i>
+
+      <div class="hero-inner">
+        <div>
+          <p class="eyebrow">Ramadhan 1448 H</p>
+          <h1 id="judul">Satu paket buka puasa, <em>satu senyum</em> anak.</h1>
+          <p class="lead">Infaq Bunda menghadirkan ifthar, kajian, dan TPA untuk anak-anak Masjid Umar Al Faruq selama sebulan penuh.</p>
+          <div class="cta">
+            <a class="btn btn-light" href="#cara">Berinfaq sekarang</a>
+            <a class="btn btn-ghost-light" href="#kebutuhan">Lihat rincian dana</a>
+          </div>
+        </div>
+
+        <div class="hero-card" aria-live="polite">
+          <div class="hc-top">
+            <span>Dana terkumpul</span>
+          </div>
+          <div class="big num" id="terkumpul">Rp 0</div>
+          <div class="track"><div class="fill" id="fill"></div></div>
+          <div class="hc-meta num"><span><b id="persen">0%</b> dari target</span><span>Target <b id="target">Rp 116.000.000</b></span></div>
+          <div class="hc-grid num">
+            <div><strong id="donatur">0</strong><span>Donatur tercatat</span></div>
+            <div><strong id="paket">0</strong><span>Paket anak setara</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- KEBUTUHAN -->
+  <section class="block" id="kebutuhan">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <p class="kicker">Transparansi</p>
+          <h2>Untuk apa dana ini?</h2>
+        </div>
+        <p>Rincian kebutuhan Ramadhan Fest, supaya Bunda tahu ke mana setiap rupiah infaq disalurkan.</p>
+      </div>
+
+      <div class="needs num">
+        <div class="need">
+          <h3>Sie Konsumsi</h3>
+          <p>Ifthar Rp 23.750.000 dan makan Rp 71.250.000, termasuk paket buka puasa anak</p>
+          <div class="amt">Rp 95.000.000</div>
+          <div class="share"><i style="width:81.9%"></i></div>
+        </div>
+        <div class="need">
+          <h3>Sie Acara</h3>
+          <p>Imam tarawih, kajian, pengajar TPA, THR anak, dan hadiah</p>
+          <div class="amt">Rp 15.500.000</div>
+          <div class="share"><i style="width:13.4%"></i></div>
+        </div>
+        <div class="need">
+          <h3>Operasional</h3>
+          <p>Kebutuhan harian masjid selama acara</p>
+          <div class="amt">Rp 3.500.000</div>
+          <div class="share"><i style="width:3%"></i></div>
+        </div>
+        <div class="need">
+          <h3>I’tikaf</h3>
+          <p>Sepuluh malam terakhir</p>
+          <div class="amt">Rp 2.000.000</div>
+          <div class="share"><i style="width:1.7%"></i></div>
+        </div>
+        <div class="need featured">
+          <h3>Paket buka puasa anak</h3>
+          <p>Bunda bisa berinfaq per paket, berapa pun jumlahnya</p>
+          <div class="amt">Rp 20.000<small>per paket</small></div>
+        </div>
+        <div class="need total">
+          <h3>Total kebutuhan</h3>
+          <div class="amt">Rp 116.000.000</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CARA -->
+  <section class="block" id="cara">
+    <div class="wrap">
+      <div class="head">
+        <div>
+          <p class="kicker">Cara berinfaq</p>
+          <h2>Cukup tiga langkah.</h2>
+        </div>
+        <p>Transfer seperti biasa, lalu catat di halaman ini agar panitia bisa membukukan infaq Bunda dengan rapi.</p>
+      </div>
+
+      <div class="steps">
+        <div class="step"><h3>Transfer infaq</h3><p>Lewat rekening BSI atau scan QRIS di bawah. Satu paket buka puasa anak Rp 20.000.</p></div>
+        <div class="step"><h3>Catat di halaman ini</h3><p>Isi formulir singkat. Data langsung masuk ke pembukuan panitia.</p></div>
+        <div class="step"><h3>Kirim bukti</h3><p>Setelah mencatat, kirim bukti transfer ke panitia lewat WhatsApp dengan satu ketukan.</p></div>
+      </div>
+
+      <div class="pay">
+        <div class="card">
+          <div class="bank-logo"><b>BSI</b>Bank Syariah Indonesia</div>
+          <div class="acct num" id="rek">7231 6938 36</div>
+          <p class="acct-name">a.n. Shobrina Adila Taqiyya</p>
+          <button class="btn btn-primary" id="salin" type="button">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg>
+            <span>Salin nomor rekening</span>
+          </button>
+        </div>
+        <div class="card">
+          <div class="qris">
+            <button type="button" id="buka-qris" aria-label="Perbesar kode QRIS"><img src="qris.jpg" alt="Kode QRIS Masjid Umar Al Faruq, NMID ID1026472672462" width="108" height="152" loading="lazy"></button>
+            <div>
+              <h3>Atau scan QRIS</h3>
+              <p>Bisa dengan m-banking atau e-wallet apa saja.</p>
+              <a href="qris.jpg" download="QRIS-Masjid-Umar-Al-Faruq.jpg">Simpan gambar QRIS</a>
+            </div>
+          </div>
+          <p class="note">Masjid Umar Al Faruq · NMID ID1026472672462</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATAT -->
+  <section class="block" id="catat">
+    <div class="wrap form-grid">
+      <div class="aside">
+        <p class="kicker">Catat infaq</p>
+        <h2>Sudah transfer? Catat di sini.</h2>
+        <p>Data hanya dipakai panitia untuk pembukuan. Bunda boleh memilih untuk tampil sebagai “Hamba Allah”.</p>
+        <div class="prayers" id="doa">
+          <div class="prayers-empty">Doa dan pesan dari para donatur akan tampil di sini.</div>
+        </div>
+      </div>
+
+      <div class="card">
+        <form id="f-donasi" novalidate>
+          <div class="row two">
+            <label class="f">Nama Bunda
+              <input class="input" id="d-nama" autocomplete="name" required>
+            </label>
+            <label class="f"><span>Nomor WhatsApp <small>Opsional</small></span>
+              <input class="input" id="d-hp" type="tel" inputmode="tel" autocomplete="tel" placeholder="08…">
+            </label>
+          </div>
+
+          <div class="row">
+            <label class="f">Nominal infaq
+              <div class="money"><span>Rp</span><input class="input num" id="d-nominal" inputmode="numeric" placeholder="0" required></div>
+            </label>
+            <div class="chips" id="chips">
+              <button type="button" class="chip" data-v="20000">1 paket · 20 rb</button>
+              <button type="button" class="chip" data-v="50000">50 rb</button>
+              <button type="button" class="chip" data-v="100000">5 paket · 100 rb</button>
+              <button type="button" class="chip" data-v="200000">10 paket · 200 rb</button>
+              <button type="button" class="chip" data-v="500000">500 rb</button>
+            </div>
+          </div>
+
+          <div class="row two">
+            <label class="f">Tanggal transfer
+              <input class="input" id="d-tgl" type="date" required>
+            </label>
+            <div class="f" style="display:grid;gap:6px;font-size:14px;font-weight:600">Lewat apa?
+              <div class="seg" role="radiogroup" aria-label="Metode infaq">
+                <input type="radio" name="via" id="v1" value="Transfer BSI" checked><label for="v1">BSI</label>
+                <input type="radio" name="via" id="v2" value="QRIS"><label for="v2">QRIS</label>
+                <input type="radio" name="via" id="v3" value="Tunai ke panitia"><label for="v3">Tunai</label>
+              </div>
+            </div>
+          </div>
+
+          <label class="f"><span>Doa atau pesan <small>Opsional</small></span>
+            <textarea class="input" id="d-doa" rows="3" maxlength="300" placeholder="Semoga menjadi amal jariyah…"></textarea>
+          </label>
+
+          <label class="check"><input type="checkbox" id="d-anon"> Tampilkan sebagai “Hamba Allah”</label>
+
+          <div class="msg" id="m-donasi" role="alert"></div>
+          <button class="btn btn-primary btn-block" type="submit" id="b-donasi">Kirim catatan infaq</button>
+        </form>
+
+        <div class="done" id="done-donasi" aria-live="polite">
+          <div class="tick"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+          <h3 id="done-title">Jazakillahu khairan.</h3>
+          <p id="done-text"></p>
+          <div class="actions">
+            <a class="btn btn-wa" id="wa-link" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.7 11.7 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2l-.5-.3z"/></svg>
+              Kirim bukti ke WhatsApp
+            </a>
+            <button class="btn btn-outline" type="button" id="lagi">Catat infaq lain</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MASUKAN -->
+  <section class="block" id="masukan">
+    <div class="wrap form-grid">
+      <div class="aside">
+        <p class="kicker">Saran dan kritik</p>
+        <h2>Bagaimana pengalaman Bunda?</h2>
+        <p>Masukan Bunda membuat Ramadhan Fest tahun depan lebih baik. Boleh tanpa nama.</p>
+      </div>
+
+      <div class="card">
+        <form id="f-saran" novalidate>
+          <div class="f" style="display:grid;gap:8px;font-size:14px;font-weight:600">Seberapa puas Bunda?
+            <div class="rate" role="radiogroup" aria-label="Tingkat kepuasan">
+              <button type="button" data-v="1" aria-pressed="false"><b>1</b><span>Kurang</span></button>
+              <button type="button" data-v="2" aria-pressed="false"><b>2</b><span>Cukup</span></button>
+              <button type="button" data-v="3" aria-pressed="false"><b>3</b><span>Baik</span></button>
+              <button type="button" data-v="4" aria-pressed="false"><b>4</b><span>Puas</span></button>
+              <button type="button" data-v="5" aria-pressed="false"><b>5</b><span>Sangat</span></button>
+            </div>
+          </div>
+          <div class="row two">
+            <label class="f">Tentang apa?
+              <select class="input" id="s-topik">
+                <option>Konsumsi (ifthar dan makan)</option>
+                <option>Kajian dan acara</option>
+                <option>TPA dan kegiatan anak</option>
+                <option>Kebersihan dan tempat</option>
+                <option>Informasi dan pendataan</option>
+                <option>Lainnya</option>
+              </select>
+            </label>
+            <label class="f"><span>Nama <small>Boleh dikosongkan</small></span>
+              <input class="input" id="s-nama" autocomplete="name">
+            </label>
+          </div>
+          <label class="f">Saran atau kritik
+            <textarea class="input" id="s-isi" rows="4" maxlength="1000"></textarea>
+          </label>
+          <div class="msg" id="m-saran" role="alert"></div>
+          <button class="btn btn-outline btn-block" type="submit" id="b-saran">Kirim masukan</button>
+        </form>
+        <div class="done" id="done-saran" aria-live="polite">
+          <div class="tick"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+          <h3>Terima kasih, Bunda.</h3>
+          <p>Masukan Anda sudah kami terima dan akan dibaca panitia.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap foot">
+    <div>
+      <strong>Panitia Ramadhan Fest 1448 H</strong>
+      Masjid Umar Al Faruq · Yayasan Qurrota A’yun
+    </div>
+    <div class="contacts">
+      <a href="https://wa.me/6285712698621" target="_blank" rel="noopener">Ust. Adila · 0857 1269 8621</a>
+      <a href="https://wa.me/6285764139239" target="_blank" rel="noopener">Ust. Iffa · 0857 6413 9239</a>
+    </div>
+  </div>
+</footer>
+
+<div class="mbar" id="mbar">
+  <a class="btn btn-outline" href="#cara">Rekening</a>
+  <a class="btn btn-primary" href="#catat">Catat infaq</a>
+</div>
+
+<dialog id="dlg-qris">
+  <img src="qris.jpg" alt="Kode QRIS Masjid Umar Al Faruq" width="720" height="1013">
+  <div class="dlg-foot">
+    <a class="btn btn-primary" style="flex:1" href="qris.jpg" download="QRIS-Masjid-Umar-Al-Faruq.jpg">Simpan gambar</a>
+    <button class="btn btn-outline" type="button" onclick="this.closest('dialog').close()">Tutup</button>
+  </div>
+</dialog>
+
+<script>
+/* =========================================================
+   PENGATURAN
+   SHEET_URL : tempel alamat Web App Google Apps Script
+               (berakhiran /exec). Lihat file apps-script/Code.gs
+   ========================================================= */
+const SHEET_URL = "";
+const WA_ADMIN  = "6285712698621";
+const TARGET    = 116000000;
+const HARGA_PAKET = 20000;
+
+const $ = id => document.getElementById(id);
+const rp = n => "Rp " + Math.round(Number(n) || 0).toLocaleString("id-ID");
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&":"&amp;", "<":"&lt;", ">":"&gt;", '"':"&quot;", "'":"&#39;" }[c]));
+
+/* ---------- tema ---------- */
+$("theme").onclick = () => {
+  const d = document.documentElement;
+  const dark = d.dataset.theme ? d.dataset.theme === "dark" : matchMedia("(prefers-color-scheme: dark)").matches;
+  d.dataset.theme = dark ? "light" : "dark";
+  try { localStorage.setItem("rf-tema", d.dataset.theme); } catch (e) {}
+};
+try { const t = localStorage.getItem("rf-tema"); if (t) document.documentElement.dataset.theme = t; } catch (e) {}
+
+/* ---------- header & bar bawah ---------- */
+const onScroll = () => {
+  $("top").classList.toggle("scrolled", scrollY > 8);
+  const catat = $("catat").getBoundingClientRect();
+  $("mbar").classList.toggle("show", scrollY > 500 && catat.top > innerHeight);
+};
+addEventListener("scroll", onScroll, { passive: true }); onScroll();
+
+/* ---------- progres dana (dibaca dari spreadsheet) ---------- */
+function tampilkanProgres(d) {
+  const got = Number(d.terkumpul) || 0, target = Number(d.target) || TARGET;
+  const pct = Math.min(100, got / target * 100);
+  $("terkumpul").textContent = rp(got);
+  $("target").textContent = rp(target);
+  $("persen").textContent = (pct > 0 && pct < 1 ? pct.toFixed(1) : Math.round(pct)) + "%";
+  $("donatur").textContent = (Number(d.donatur) || 0).toLocaleString("id-ID");
+  $("paket").textContent = Math.floor(got / HARGA_PAKET).toLocaleString("id-ID");
+  requestAnimationFrame(() => setTimeout(() => $("fill").style.width = pct + "%", 200));
+  const list = (d.doa || []).filter(x => x && x.doa);
+  if (list.length) {
+    $("doa").innerHTML = list.slice(0, 4).map(x =>
+      `<div class="prayer"><q>${esc(x.doa)}</q><span>${esc(x.nama || "Hamba Allah")}</span></div>`).join("");
+  }
+}
+tampilkanProgres({ terkumpul: 0, target: TARGET, donatur: 0 });
+
+async function muatProgres() {
+  if (!SHEET_URL) return;
+  try {
+    const r = await fetch(SHEET_URL + "?aksi=ringkasan", { cache: "no-store" });
+    tampilkanProgres(await r.json());
+  } catch (e) { /* biarkan angka default */ }
+}
+
+/* ---------- salin rekening ---------- */
+$("salin").onclick = async () => {
+  const label = $("salin").querySelector("span");
+  try { await navigator.clipboard.writeText("7231693836"); label.textContent = "Tersalin, terima kasih"; }
+  catch (e) { label.textContent = "Nomor: 7231693836"; }
+  setTimeout(() => label.textContent = "Salin nomor rekening", 2500);
+};
+
+/* ---------- QRIS ---------- */
+$("buka-qris").onclick = () => $("dlg-qris").showModal();
+$("dlg-qris").addEventListener("click", e => { if (e.target === e.currentTarget) e.currentTarget.close(); });
+
+/* ---------- nominal ---------- */
+const nominalInput = $("d-nominal");
+const angka = () => Number(nominalInput.value.replace(/\D/g, "")) || 0;
+const sinkronChip = () => document.querySelectorAll("#chips .chip").forEach(c =>
+  c.setAttribute("aria-pressed", String(Number(c.dataset.v) === angka())));
+document.querySelectorAll("#chips .chip").forEach(c => c.onclick = () => {
+  nominalInput.value = Number(c.dataset.v).toLocaleString("id-ID"); sinkronChip();
+});
+nominalInput.addEventListener("input", () => {
+  const n = angka(); nominalInput.value = n ? n.toLocaleString("id-ID") : ""; sinkronChip();
+});
+const setHariIni = () => {
+  const t = new Date(); t.setMinutes(t.getMinutes() - t.getTimezoneOffset());
+  $("d-tgl").value = t.toISOString().slice(0, 10);
+};
+setHariIni();
+
+/* ---------- penilaian ---------- */
+let rating = 0;
+document.querySelectorAll(".rate button").forEach(b => b.onclick = () => {
+  rating = +b.dataset.v;
+  document.querySelectorAll(".rate button").forEach(x => x.setAttribute("aria-pressed", String(x === b)));
+});
+
+function galat(id, text) { const m = $(id); m.className = "msg show err"; m.textContent = text; }
+function bersih(id) { $(id).className = "msg"; }
+
+/* ---------- kirim ke Google Sheets ----------
+   Bila gagal / belum diatur, data disimpan di perangkat
+   dan dikirim ulang otomatis saat halaman dibuka lagi. */
+const ANTREAN = "rf-antrean";
+function simpanLokal(p) {
+  try { const q = JSON.parse(localStorage.getItem(ANTREAN) || "[]"); q.push(p); localStorage.setItem(ANTREAN, JSON.stringify(q)); } catch (e) {}
+}
+async function post(p) {
+  await fetch(SHEET_URL, { method: "POST", mode: "no-cors", headers: { "Content-Type": "text/plain;charset=utf-8" }, body: JSON.stringify(p) });
+}
+async function kirim(p) {
+  if (!SHEET_URL) { simpanLokal(p); return false; }
+  try { await post(p); return true; } catch (e) { simpanLokal(p); return false; }
+}
+async function kirimAntrean() {
+  if (!SHEET_URL) return;
+  let q = [];
+  try { q = JSON.parse(localStorage.getItem(ANTREAN) || "[]"); } catch (e) { return; }
+  const sisa = [];
+  for (const p of q) { try { await post(p); } catch (e) { sisa.push(p); } }
+  try { localStorage.setItem(ANTREAN, JSON.stringify(sisa)); } catch (e) {}
+}
+
+/* ---------- form infaq ---------- */
+$("f-donasi").addEventListener("submit", async e => {
+  e.preventDefault(); bersih("m-donasi");
+  const nama = $("d-nama").value.trim(), nom = angka();
+  if (!nama) { $("d-nama").focus(); return galat("m-donasi", "Mohon isi nama Bunda terlebih dahulu."); }
+  if (nom < 1000) { nominalInput.focus(); return galat("m-donasi", "Mohon isi nominal infaq, minimal Rp 1.000."); }
+  if (!$("d-tgl").value) return galat("m-donasi", "Mohon isi tanggal transfer.");
+
+  const anon = $("d-anon").checked;
+  const via = document.querySelector('input[name="via"]:checked').value;
+  const data = {
+    jenis: "donasi", waktu: new Date().toISOString(), nama,
+    tampil: anon ? "Hamba Allah" : nama, hp: $("d-hp").value.trim(),
+    nominal: nom, tanggal: $("d-tgl").value, via, doa: $("d-doa").value.trim()
+  };
+
+  const btn = $("b-donasi"); btn.disabled = true; btn.textContent = "Mengirim…";
+  const ok = await kirim(data);
+  btn.disabled = false; btn.textContent = "Kirim catatan infaq";
+
+  const pesan = encodeURIComponent(`Assalamu'alaikum Ustadzah, saya ${nama} sudah berinfaq ${rp(nom)} untuk Ramadhan Fest 1448 H (${via}, ${data.tanggal}). Berikut bukti transfernya.`);
+  $("wa-link").href = `https://wa.me/${WA_ADMIN}?text=${pesan}`;
+  $("done-title").textContent = `Jazakillahu khairan, ${nama}.`;
+  $("done-text").textContent = ok
+    ? `Infaq ${rp(nom)} sudah tercatat. Langkah terakhir: kirim bukti transfer ke panitia agar bisa segera diverifikasi.`
+    : `Infaq ${rp(nom)} tersimpan sementara di perangkat ini dan akan dikirim otomatis nanti. Mohon tetap kirim bukti transfer ke panitia.`;
+  $("f-donasi").style.display = "none";
+  $("done-donasi").classList.add("show");
+  $("done-donasi").scrollIntoView({ block: "center", behavior: "smooth" });
+});
+$("lagi").onclick = () => {
+  $("f-donasi").reset(); setHariIni(); sinkronChip();
+  $("done-donasi").classList.remove("show"); $("f-donasi").style.display = "";
+};
+
+/* ---------- form masukan ---------- */
+$("f-saran").addEventListener("submit", async e => {
+  e.preventDefault(); bersih("m-saran");
+  const isi = $("s-isi").value.trim();
+  if (!rating) return galat("m-saran", "Mohon pilih tingkat kepuasan Bunda dulu.");
+  if (!isi) { $("s-isi").focus(); return galat("m-saran", "Mohon tulis saran atau kritik Bunda."); }
+  const btn = $("b-saran"); btn.disabled = true; btn.textContent = "Mengirim…";
+  await kirim({ jenis: "saran", waktu: new Date().toISOString(), nama: $("s-nama").value.trim() || "Anonim", kepuasan: rating, topik: $("s-topik").value, isi });
+  btn.disabled = false; btn.textContent = "Kirim masukan";
+  $("f-saran").style.display = "none"; $("done-saran").classList.add("show");
+});
+
+kirimAntrean().then(muatProgres);
+</script>
+</body>
+</html>
